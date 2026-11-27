@@ -1,0 +1,42 @@
+button {
+    padding: 10px 24px;
+    margin: 3px;
+    font-size: 1rem;
+    border-color: black;
+    border-radius: 8px;
+    background-color: #6e40d9;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+body {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+#themeSwitch{
+    background-color: black;
+}
+body.dark #themeSwitch {
+    background-color: white;
+    color: black;
+}
+body {
+    background-color: #f9fafb;
+    --text: #1f2937;
+    --toggle-bg: black;
+    --toggle-text: white;
+}
+
+body.dark {
+    --bg: #111827;
+    --text: #f3f4f6;
+    --toggle-bg: white;
+    --toggle-text: black;
+}
+
+#themeToggle {
+    background-color: var(--toggle-bg);
+    color: var(--toggle-text);
+}
