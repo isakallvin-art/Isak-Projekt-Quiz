@@ -8,27 +8,104 @@
     <script src="script.js" defer></script>
 </head>
 <body>
-    <button id="themeSwitch">Mörkt läge</button>
-    <h1>ISAK'S QUIZ</h1>
+    <button id="themeSwitch">Mörkt läge 🌙</button>
+    <h1>🕹️GAMING QUIZ!!!👾</h1>
     <div class="question" data-correct="true">
-        <h2>Test sant eller falskt fråga!</h2>
+        <h2>Nintendo grundades redan 1889.</h2>
         <button data-answer="true">Sant</button>
         <button data-answer="false">Falskt</button>
-        <p class="feedback"></p>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question" data-correct="true">
+        <h2>Super Mario Bros släpptes ursprungligen till Nintendo 64.</h2>
+        <button data-answer="false">Sant</button>
+        <button data-answer="true">Falskt</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question" data-correct="true">
+        <h2>När släpptes första Grand Theft Auto?</h2>
+        <button data-answer="false">1989</button>
+        <button data-answer="true">1997</button>
+        <button data-answer="false">2000</button>
+        <button data-answer="false">2005</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question" data-correct="true">
+        <h2>Tetris skapades av en programmerare i Sovjetunionen.</h2>
+        <button data-answer="true">Sant</button>
+        <button data-answer="false">Falskt</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question multi" data-correct="b,c">
+        <h2>Vilka är de två mest sålda spelkonsolerna? </h2>
+        <label><input type="checkbox" value="a">Xbox 360</label>
+        <label><input type="checkbox" value="b">PlayStation 2</label>
+        <label><input type="checkbox" value="c">Nintendo Switch</label>
+        <label><input type="checkbox" value="d">PlayStation 3</label>
+        <button class="check">Svara</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question" data-correct="true">
+        <h2>Vilket år kom de allra första videospelet Tennis for Two?</h2>
+        <button data-answer="true">1958</button>
+        <button data-answer="false">1961</button>
+        <button data-answer="false">1976</button>
+        <button data-answer="false">1981</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question multi" data-correct="b,c,d">
+        <h2>Vilka tre spel skapades av Rockstar Games?</h2>
+        <label><input type="checkbox" value="a">Cyberpunk 2077</label>
+        <label><input type="checkbox" value="b">Max Payne</label>
+        <label><input type="checkbox" value="c">Grand Theft Auto</label>
+        <label><input type="checkbox" value="d">Red Dead Redemption</label>
+        <button class="check">Svara</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question multi" data-correct="a,d">
+        <h2>Vilka två namn är Nintendo-karaktärer?</h2>
+        <label><input type="checkbox" value="a">Princess Peach</label>
+        <label><input type="checkbox" value="b">Sonic</label>
+        <label><input type="checkbox" value="c">Solid Snake</label>
+        <label><input type="checkbox" value="d">Yoshi</label>
+        <button class="check">Svara</button>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question" data-correct="true">
+        <h2>Vilket år släpptes första Pokémon-spelen i Japan?</h2>
+        <button data-answer="false">1989</button>
+        <button data-answer="false">1992</button>
+        <button data-answer="true">1994</button>
+        <button data-answer="false">1998</button>
+        <h2 class="feedback"></h2>
     </div>
     <div class="question" data-correct="false">
-        <h2>Test sant eller falskt fråga!</h2>
+        <h2>Doom var det första spelet i förstapersonsperspektiv.</h2>
         <button data-answer="true">Sant</button>
         <button data-answer="false">Falskt</button>
-        <p class="feedback"></p>
+        <h2 class="feedback"></h2>
+    </div>
+    <div class="question multi" data-correct="a,c,d">
+        <h2>Vilka tre spel är producerade i Sverige?</h2>
+        <label><input type="checkbox" value="a">Battlefield</label>
+        <label><input type="checkbox" value="b">Angry Birds</label>
+        <label><input type="checkbox" value="c">Minecraft</label>
+        <label><input type="checkbox" value="d">Candy Crush</label>
+        <button class="check">Svara</button>
+        <h2 class="feedback"></h2>
     </div>
     <div class="question" data-correct="true">
-        <h2>Test 4 alternativ fråga!</h2>
-        <button data-answer="true">10</button>
-        <button data-answer="false">20</button>
-        <button data-answer="false">40</button>
-        <button data-answer="false">70</button>
-        <p class="feedback"></p>
+        <h2>Vilket är det mest sålda spelet någonsin? Med 350+ miljoner sålda ex!</h2>
+        <button data-answer="false">Grand Theft Auto V</button>
+        <button data-answer="false">The Elder Scrolls V Skyrim</button>
+        <button data-answer="false"> Mario Kart 8 Deluxe</button>
+        <button data-answer="true">Minecraft</button>
+        <h2 class="feedback"></h2>
     </div>
+    <div class="result">
+        <button>Se resultat!</button>
+        <h2 class="showResult"></h2>
+    </div>
+    <div class="summary"></div>
 </body>
 </html>
